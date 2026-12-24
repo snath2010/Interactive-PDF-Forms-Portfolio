@@ -1,2 +1,24 @@
-# Interactive-PDF-Forms-Portfolio
-My portfolio of fillable Adobe PDF forms and custom JavaScript calculations.
+# 📄 Interactive Fillable PDF Forms Portfolio
+
+Hi there! 👋 I am a professional **Adobe Acrobat Fillable PDF Form Designer**. I convert static documents (Word, Excel, Scanned PDFs, Images) into smart, user-friendly, and dynamic interactive PDF forms.
+
+### 🛠️ My Core Expertise:
+* **Fillable Form Fields:** Text boxes, Checkboxes, Radio buttons, Dropdown lists, and Date pickers.
+* **Custom JavaScript Calculations:** Auto-sum, tax/discount calculation, conditional formatting, and field validation.
+* **Digital Signatures & Action Buttons:** Print, Reset, Clear, and Submit by Email buttons.
+* **Clean & Responsive Layout:** Exact alignment, proper tab order, and brand-matched typography.
+
+---
+
+### 📂 Sample Interactive Forms (Click to View & Download)
+
+1. **[Client Intake / Registration Form](Fillable-PDF-Auto-Debit-Form-adobe-acrobat.pdf)**  
+   *Features: Auto-formatting phone/date fields, dropdown menus, and digital signature.*
+
+2. **[Automated Invoice / Order Form](আপনার-ফাইলের-নাম-২.pdf)**  
+   *Features: Custom JavaScript auto-calculation for subtotals, taxes, and grand total.*
+
+---
+
+### 💼 Need a Custom Fillable PDF Form?
+Feel free to reach out to me on **Upwork** to discuss your project requirements!
